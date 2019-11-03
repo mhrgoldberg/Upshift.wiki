@@ -23,6 +23,7 @@
 
 * `primary_sport` is an optional dropdown of `running, cycling, multisport, triathlon`
 * `gender` is a dropdown of `male, female, other`
+* `location` should be in the format city/area, state eg. > Bay Area, CA
 * goals are optional but highly encouraged!
 ___________________________________________________________________________________________________________________________
 
