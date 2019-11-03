@@ -41,7 +41,7 @@ ________________________________________________________________________________
 
 `belongs_to :user`
 `has_many :workouts`
-'has_one :training_stats'
+`has_one :training_stats`
 * routes store data about workout profile and full gpx file
 * not all routes are associated with a workout workouts
 * the gpx file holds all workout data, new workouts must have associated route
