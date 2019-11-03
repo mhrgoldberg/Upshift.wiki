@@ -1,4 +1,4 @@
-## Users
+## users
 
 | Column Name     | Data Type | Details                   |
 |-----------------|---------- |---------------------------|
@@ -23,29 +23,30 @@
 * goals are optional but highly encouraged!
 ___________________________________________________________________________________________________________________________
 
-## Routes
+## routes
 
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
 | user_id        | integer   | not null, indexed     |
-| distance       | integer   | not null, indexed     |
-| elevation_gain | integer   | not null              |
-| elevation_loss | integer   | not null              |
+| distance       | float     | not null, indexed     |
+| elevation_gain | float     | not null              |
+| elevation_loss | float     | not null              |
+| max_elevation  | float     | not null              |
 | gpx            | text      | not null              |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
 
 `belongs_to user`
-`has_one workouts`
+`has_many workouts`
 * routes store data about workout profile and full gpx file
-* routes are not reused for similar workouts, for best accuracy the gpx file should be unique to the specific workout
-* the gpx file holds all workout data. 
+* not all routes are associated with a workout workouts
+* the gpx file holds all workout data, new workouts must have associated route
 * More information on gpx files: [gpx wikipedia](https://en.m.wikipedia.org/wiki/GPS_Exchange_Format)
 
 
 ___________________________________________________________________________________________________________________________
-## Workouts
+## workouts
 
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
@@ -53,7 +54,7 @@ ________________________________________________________________________________
 | user_id        | integer   | not null, indexed     |
 | route_id       | integer   | not null, indexed     |
 | title          | string    | not null, indexed     |
-| total_duration | integer   | not null              |
+| total_duration | float     | not null              |
 | avg_hr         | integer   |                       |
 | resting_hr     | integer   |                       |
 | workout_goal   | string    |                       |
@@ -61,11 +62,36 @@ ________________________________________________________________________________
 | mood           | integer   |                       |
 | motivation     | integer   |                       |
 | quality        | integer   |                       |
+| description    | text      |                       |
 | comment        | text      |                       |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
 
 `belongs_to: user`
 `belong_to: route`
-*  physiological and recovery data is stored in workout table
+* physiological and recovery data is stored in workout table
 * `fatigue, mood, motivation, quality` are dropdowns ranked on a 1-5 scale
+* must have a corresponding route
+
+___________________________________________________________________________________________________________________________
+## training_analysis
+
+| Column Name         | Data Type | Details               |
+|---------------------|-----------|-----------------------|
+| id                  | integer   | not null, primary key |
+| user_id             | integer   | not null, indexed     |
+| total_run_distance  | float     | not null              |
+| total_run_duration  | float     | not null              |
+| total_bike_distance | float     | not null              |
+| total_bike_duration | float     | not null              |
+| total_distance      | float     | not null              |
+| total_duration      | float     | not null              |
+| avg_fatigue         | float     | not null              |
+| avg_mood            | float     | not null              |
+| avg_motivation      | float     | not null              |
+| avg_quality         | float     | not null              |
+| created_at          | datetime  | not null              |
+| updated_at          | datetime  | not null              |
+
+* Totals will be a display page
+* Some totals will be displayed on workout feed
