@@ -59,6 +59,7 @@ ________________________________________________________________________________
 | user_id        | integer   | not null, indexed     |
 | route_id       | integer   | not null, indexed     |
 | title          | string    | not null, indexed     |
+| type           | string    | not null, indexed     |
 | total_duration | float     | not null              |
 | avg_hr         | integer   |                       |
 | resting_hr     | integer   |                       |
@@ -75,6 +76,7 @@ ________________________________________________________________________________
 `belongs_to :user`
 `belong_to :route`
 
+* `type` is a dropdown of `running, cycling`
 * physiological and recovery data is stored in workout table
 * `fatigue, mood, motivation, quality` are dropdowns ranked on a 1-5 scale
 * must have a corresponding route
