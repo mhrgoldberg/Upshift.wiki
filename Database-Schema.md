@@ -40,8 +40,8 @@ ________________________________________________________________________________
 `has_one workouts`
 * routes store data about workout profile and full gpx file
 * routes are not reused for similar workouts, for best accuracy the gpx file should be unique to the specific workout
-* the gpx file holds all workout data. See below link for the wiki about the file format:
-[gpx wikipedia](https://en.m.wikipedia.org/wiki/GPS_Exchange_Format)
+* the gpx file holds all workout data. 
+* More information on gpx files: [gpx wikipedia](https://en.m.wikipedia.org/wiki/GPS_Exchange_Format)
 
 
 ___________________________________________________________________________________________________________________________
@@ -69,4 +69,3 @@ ________________________________________________________________________________
 `belong_to: route`
 *  physiological and recovery data is stored in workout table
 * `fatigue, mood, motivation, quality` are dropdowns ranked on a 1-5 scale
-
