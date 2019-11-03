@@ -18,7 +18,7 @@
 
 `has_many workouts`
 `has_many routes`
-* primary_sport is a optional dropdown of running, cycling, multisport, triathlon
+* primary_sport is a optional dropdown of `running, cycling, multisport, triathlon`
 * gender is a dropdown of `male, female, other`
 * goals are optional but highly encouraged!
 ___________________________________________________________________________________________________________________________
