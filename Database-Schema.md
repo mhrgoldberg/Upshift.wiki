@@ -2,6 +2,7 @@
 
 | Column Name     | Data Type | Details                   |
 |-----------------|---------- |---------------------------|
+| id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
@@ -16,8 +17,9 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-`has_many workouts`
-`has_many routes`
+`has_many :workouts`
+`has_many :routes`
+`has_one :training_stats`
 * primary_sport is a optional dropdown of `running, cycling, multisport, triathlon`
 * gender is a dropdown of `male, female, other`
 * goals are optional but highly encouraged!
@@ -37,8 +39,9 @@ ________________________________________________________________________________
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
 
-`belongs_to user`
-`has_many workouts`
+`belongs_to :user`
+`has_many :workouts`
+'has_one :training_stats'
 * routes store data about workout profile and full gpx file
 * not all routes are associated with a workout workouts
 * the gpx file holds all workout data, new workouts must have associated route
@@ -67,14 +70,14 @@ ________________________________________________________________________________
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
 
-`belongs_to: user`
-`belong_to: route`
+`belongs_to :user`
+`belong_to :route`
 * physiological and recovery data is stored in workout table
 * `fatigue, mood, motivation, quality` are dropdowns ranked on a 1-5 scale
 * must have a corresponding route
 
 ___________________________________________________________________________________________________________________________
-## training_analysis
+## training_stats
 
 | Column Name         | Data Type | Details               |
 |---------------------|-----------|-----------------------|
@@ -93,5 +96,7 @@ ________________________________________________________________________________
 | created_at          | datetime  | not null              |
 | updated_at          | datetime  | not null              |
 
-* Totals will be a display page
-* Some totals will be displayed on workout feed
+`belongs_to :user`
+
+* Totals will have a display page
+* Some totals will also be displayed on workout feed
