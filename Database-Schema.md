@@ -27,6 +27,7 @@
 * goals are optional but highly encouraged!
 ___________________________________________________________________________________________________________________________
 
+
 ## routes
 
 | Column Name    | Data Type | Details               |
@@ -38,6 +39,7 @@ ________________________________________________________________________________
 | elevation_gain | float     | not null              |
 | elevation_loss | float     | not null              |
 | max_elevation  | float     | not null              |
+| avg_speed      | float     | not null              |
 | data           | text      | not null              |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
