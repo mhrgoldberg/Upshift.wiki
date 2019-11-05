@@ -95,8 +95,6 @@ ________________________________________________________________________________
 | total_run_duration  | float     | not null              |
 | total_bike_distance | float     | not null              |
 | total_bike_duration | float     | not null              |
-| total_distance      | float     | not null              |
-| total_duration      | float     | not null              |
 | avg_fatigue         | float     | not null              |
 | avg_mood            | float     | not null              |
 | avg_motivation      | float     | not null              |
