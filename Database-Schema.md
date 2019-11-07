@@ -40,7 +40,7 @@ ________________________________________________________________________________
 | elevation_loss | float     | not null              |
 | max_elevation  | float     | not null              |
 | avg_speed      | float     | not null              |
-| data           | text      | not null              |
+| data           | xml       | not null              |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
 
@@ -48,7 +48,7 @@ ________________________________________________________________________________
 `has_many :workouts`
 `has_one :training_stats`
 
-* `type` is a dropdown of `running, cycling`
+* `type` is a dropdown of `running, cycling, swimming`
 * not all routes are associated with a workout
 * new workouts must have associated route
 
@@ -63,7 +63,7 @@ ________________________________________________________________________________
 | route_id       | integer   | not null, indexed     |
 | title          | string    | not null, indexed     |
 | type           | string    | not null, indexed     |
-| total_duration | float     | not null              |
+| total_duration | bigint    | not null              |
 | avg_hr         | integer   |                       |
 | resting_hr     | integer   |                       |
 | workout_goal   | string    |                       |
@@ -79,29 +79,7 @@ ________________________________________________________________________________
 `belongs_to :user`
 `belong_to :route`
 
-* `type` is a dropdown of `running, cycling`
+* `type` is a dropdown of `running, cycling, swimming`
 * physiological and recovery data is stored in workout table
 * `fatigue, mood, motivation, quality` are dropdowns ranked on a 1-5 scale
 * must have a corresponding route
-
-___________________________________________________________________________________________________________________________
-## training_stats
-
-| Column Name         | Data Type | Details               |
-|---------------------|-----------|-----------------------|
-| id                  | integer   | not null, primary key |
-| user_id             | integer   | not null, indexed     |
-| total_run_distance  | float     | not null              |
-| total_run_duration  | float     | not null              |
-| total_bike_distance | float     | not null              |
-| total_bike_duration | float     | not null              |
-| avg_fatigue         | float     | not null              |
-| avg_mood            | float     | not null              |
-| avg_motivation      | float     | not null              |
-| avg_quality         | float     | not null              |
-| created_at          | datetime  | not null              |
-| updated_at          | datetime  | not null              |
-
-`belongs_to :user`
-
-* Some totals will also be displayed on workout feed
