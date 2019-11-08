@@ -13,4 +13,4 @@
 ### 7. Workout Stats/Totals(2 days)
 * Each workout will have a show page with workout stats and route map
 * The left column of the workout feed will display the current user's workout totals for the week and month organized by sport
-* Users home page will show more in-depth analytics displaying average workout stats, quality, and mood
+* Users home page will show more in-depth analytics displaying average workout stats, quality, and athlete mood
