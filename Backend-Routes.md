@@ -21,7 +21,7 @@
 
 ## Workouts
 * `GET /api/workouts/:id` - veiw a workout
-* `POST /api/user/:userId/workouts/` - Create a workout
-* `PATCH /api/user/:userId/workouts/:id` - Update a workout
+* `POST /api/workouts/` - Create a workout
+* `PATCH /api/workouts/:id` - Update a workout
 * `DELETE /api/workouts/:id` - Delete a workout
 
