@@ -66,12 +66,10 @@ ________________________________________________________________________________
 | total_duration | bigint    | not null              |
 | avg_hr         | integer   |                       |
 | resting_hr     | integer   |                       |
-| workout_goal   | string    |                       |
 | fatigue        | integer   |                       |
 | mood           | integer   |                       |
 | motivation     | integer   |                       |
 | quality        | integer   |                       |
-| description    | text      |                       |
 | comment        | text      |                       |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
