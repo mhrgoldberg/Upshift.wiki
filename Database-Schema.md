@@ -12,32 +12,22 @@
 | primary_sport   | string    |                           |
 | age             | integer   |                           |
 | gender          | string    |                           |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
-
-`has_many :workouts`
-`has_many :routes`
-`has_one  :goals`
-
-* `primary_sport` is an optional dropdown of `running, cycling, multisport, triathlon`
-* `gender` is a dropdown of `male, female, other`
-*  profile picture will be stored on AWS
-
-
-___________________________________________________________________________________________________________________________
-## goals
-
-| Column Name     | Data Type | Details                   |
-|-----------------|---------- |---------------------------|
-| id              | integer   | not null, primary key     |
-| user_id         | integer   | not null, indexed         |
 | goal_1          | text      |                           |
 | goal_2          | text      |                           |
 | goal_3          | text      |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+`has_many :workouts`
+`has_many :routes`
+
+* `primary_sport` is an optional dropdown of `running, cycling, multisport, triathlon`
+* `gender` is a dropdown of `male, female, other`
+*  profile picture will be stored on AWS
 * goals are optional but highly encouraged!
+
+
+
 ___________________________________________________________________________________________________________________________
 ## routes
 
