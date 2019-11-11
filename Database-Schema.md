@@ -6,27 +6,38 @@
 | username        | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
-| location        | string    | not null, indexed         |
+| city            | string    | not null                  |
+| state           | string    | not null                  |
+| country         | string    | not null                  |
 | primary_sport   | string    |                           |
 | age             | integer   | not null                  |
 | gender          | string    | not null                  |
-| goal_1          | string    |                           |
-| goal_2          | string    |                           |
-| goal_3          | string    |                           |
-| profile_picture | string    |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
 `has_many :workouts`
 `has_many :routes`
-`has_one :training_stats`
+`has_one  :goals`
 
 * `primary_sport` is an optional dropdown of `running, cycling, multisport, triathlon`
 * `gender` is a dropdown of `male, female, other`
-* `location` should be in the format city/area, state eg. "Bay Area, CA"
-* goals are optional but highly encouraged!
-___________________________________________________________________________________________________________________________
+*  profile picture will be stored on AWS
 
+
+___________________________________________________________________________________________________________________________
+## goals
+
+| Column Name     | Data Type | Details                   |
+|-----------------|---------- |---------------------------|
+| id              | integer   | not null, primary key     |
+| user_id         | integer   | not null, indexed         |
+| goal_1          | text      |                           |
+| goal_2          | text      |                           |
+| goal_3          | text      |                           |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+
+* goals are optional but highly encouraged!
 
 ## routes
 
