@@ -6,8 +6,9 @@
 ### 3. Hosting on Heroku
 ### 4. Creating Routes (2 days)
 * Logged in users will be able to map a route using the google api
-### 5. Saving Workouts (1.5 days)
+### 5. CRUD Workouts (1.5 days)
 * Logged in users will be able to upload a gpx file and fill out a diary for each workout
+* Logged in users will be able to view, edit and delete any of their workouts
 ### 6. Workout Feed (2 days)
 * Logged in users will be able to view a feed of all the latest workouts uploaded to the site
 ### 7. Workout Stats/Totals(2 days)
