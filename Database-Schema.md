@@ -6,12 +6,12 @@
 | username        | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
-| city            | string    | not null                  |
-| state           | string    | not null                  |
-| country         | string    | not null                  |
+| city            | string    |                           |
+| state           | string    |                           |
+| country         | string    |                           |
 | primary_sport   | string    |                           |
-| age             | integer   | not null                  |
-| gender          | string    | not null                  |
+| age             | integer   |                           |
+| gender          | string    |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
