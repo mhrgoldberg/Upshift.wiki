@@ -12,9 +12,6 @@
 | primary_sport   | string    |                           |
 | age             | integer   |                           |
 | gender          | string    |                           |
-| goal_1          | text      |                           |
-| goal_2          | text      |                           |
-| goal_3          | text      |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -24,7 +21,6 @@
 * `primary_sport` is an optional dropdown of `running, cycling, multisport, triathlon`
 * `gender` is a dropdown of `male, female, other`
 *  profile picture will be stored on AWS
-* goals are optional but highly encouraged!
 
 
 
@@ -37,17 +33,16 @@ ________________________________________________________________________________
 | user_id        | integer   | not null, indexed     |
 | distance       | float     | not null, indexed     |
 | type           | string    | not null, indexed     |
-| elevation_gain | float     | not null              |
-| elevation_loss | float     | not null              |
-| max_elevation  | float     | not null              |
+| elevation_gain | integer   | not null              |
+| elevation_loss | integer   | not null              |
+| max_elevation  | integer   | not null              |
 | avg_speed      | float     | not null              |
-| data           | xml       | not null              |
+| data           | text      | not null              |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
 
 `belongs_to :user`
 `has_many :workouts`
-`has_one :training_stats`
 
 * `type` is a dropdown of `running, cycling, swimming`
 * not all routes are associated with a workout
