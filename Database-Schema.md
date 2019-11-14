@@ -36,7 +36,6 @@ ________________________________________________________________________________
 | elevation_gain | integer   | not null              |
 | elevation_loss | integer   | not null              |
 | max_elevation  | integer   | not null              |
-| avg_speed      | float     | not null              |
 | data           | text      | not null              |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
@@ -59,7 +58,8 @@ ________________________________________________________________________________
 | route_id       | integer   | not null, indexed     |
 | title          | string    | not null, indexed     |
 | type           | string    | not null, indexed     |
-| total_duration | bigint    | not null              |
+| total_duration | integer   | not null              |
+| avg_speed      | float     | not null              |
 | avg_hr         | integer   |                       |
 | resting_hr     | integer   |                       |
 | fatigue        | integer   |                       |
