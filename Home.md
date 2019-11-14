@@ -1,4 +1,4 @@
-Welcome to the upshift wiki!
+[UpShift Live!](https://upshift.herokuapp.com/#/)
 ## Upshift Design Documents
 * [MVP List](https://github.com/mitchellreiss/upshift/wiki/MVP-List)
 * [Database Schema](https://github.com/mitchellreiss/upshift/wiki/Database-Schema)
